@@ -16,7 +16,7 @@
 <br>
 <details>
   <summary>🌷 about me</summary>
-  <p>hi! i'm christine, a mathematics student at the university of waterloo with an interest in technology, software development, and creative problem-solving. i enjoy building things, learning new skills, and combining my technical and creative interests through projects. outside of academics, you'll probably find me drawing 🎨, playing ultimate frisbee 🥏, listening to music 🎧, or exploring new cafes ☕.</p>
+  <p>hi! i'm christine, a mathematics student at the university of waterloo with an interest in technology, software development, and creative problem-solving. i enjoy building things, learning new skills, and combining my technical and creative interests through projects. outside of academics, you'll probably find me drawing 🎨, listening to music 🎧, or exploring new cafes ☕.</p>
 </details>
 <details>
   <summary>💻 tech stack</summary>
